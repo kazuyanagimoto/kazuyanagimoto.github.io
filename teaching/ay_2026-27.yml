@@ -1,3 +1,15 @@
+- title: Macroeconomics
+  info: Macro I・Q4 2026・Kobe University
+  description: RBC, New Keynesian, and DMP Models
+  image: https://kazuyanagimoto.com/course-kobe-macro1-2026/static/img/logo.svg
+  url: https://kazuyanagimoto.com/course-kobe-macro1-2026/
+  links:
+    - name: Website
+      url: https://kazuyanagimoto.com/course-kobe-macro1-2026/
+      icon: fa-solid fa-globe
+    - name: GitHub
+      url: https://github.com/kazuyanagimoto/course-kobe-macro1-2026
+      icon: fa-brands fa-github
 - title: Family Macroeconomics
   info: Macro IV・Fall 2026・Kobe University
   description: Quantitative analysis of Marriage, Fertitlity, and Gender Gaps
