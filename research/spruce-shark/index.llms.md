@@ -20,7 +20,7 @@ February 23, 2025
 
 Modified
 
-November 17, 2026
+December 1, 2026
 
 - [ Latest WP](https://arxiv.org/abs/2602.19798)
 - [ Code](https://github.com/kazuyanagimoto/spruce-shark)

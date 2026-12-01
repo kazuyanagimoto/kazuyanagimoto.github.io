@@ -22,7 +22,7 @@ August 29, 2024
 
 Modified
 
-November 17, 2026
+December 1, 2026
 
 - [ Latest WP](https://arxiv.org/abs/2603.14758)
 - [ Slides](cigs_yanagimoto.pdf)
